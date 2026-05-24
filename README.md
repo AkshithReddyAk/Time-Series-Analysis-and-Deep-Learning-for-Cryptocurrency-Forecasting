@@ -1,0 +1,2 @@
+# Time-Series-Analysis-and-Deep-Learning-for-Cryptocurrency-Forecasting
+Developed a cryptocurrency forecasting system using Time Series Analysis and Deep Learning models such as LSTM and ARIMA for predicting price trends and market volatility. • Implemented data preprocessing, feature engineering, model training, and performance evaluation using Python, TensorFlow, Pandas, NumPy, and Scikit-learn.
